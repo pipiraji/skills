@@ -1,5 +1,5 @@
 ---
-name: external-internet-skill-audit
+name: skill-external-internet-audit
 description: 'Audits installed OpenCode skills for external-internet requests and removes only those calls. Intranet requests are left intact: loopback, private IPs, internal hostnames, internal MCP/REST servers, and private registries such as Verdaccio. Use when an internal network is available but public internet is not, or when reviewing skills for public-internet dependencies (public CDNs, fonts, webhooks, git/package/container downloads).'
 license: MIT
 metadata:

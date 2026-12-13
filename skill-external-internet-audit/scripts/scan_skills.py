@@ -19,7 +19,7 @@ from urllib.parse import urlparse
 
 SKILL_DIR = Path(__file__).resolve().parent.parent
 DEFAULT_POLICY = SKILL_DIR / "config" / "policy.json"
-AUDITOR_ID = "external-internet-skill-audit"
+AUDITOR_ID = "skill-external-internet-audit"
 BACKUP_MARKER = ".pre-offline-backup"
 SKIP_DIR_NAMES = {".git", "node_modules", "__pycache__", ".venv", "venv"}
 # Keep report rows readable while preserving enough text to identify the line.
