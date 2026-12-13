@@ -1,0 +1,5 @@
+[
+  {"skills": ["clean-skill"], "query": "Extract overseas deposits from statement.csv", "files": [], "expected_behavior": ["Runs the bundled script"]},
+  {"skills": ["clean-skill"], "query": "Summarize foreign income for March", "files": [], "expected_behavior": ["Uses templates/summary.md"]},
+  {"skills": ["clean-skill"], "query": "Totals for export sales", "files": [], "expected_behavior": ["Reports rows checked and mismatches"]}
+]

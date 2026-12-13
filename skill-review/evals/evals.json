@@ -1,0 +1,42 @@
+[
+  {
+    "skills": ["skill-review"],
+    "query": "Review the skill in evals/fixtures/my-skill before I share it with the team.",
+    "files": ["evals/fixtures/my-skill/SKILL.md"],
+    "expected_behavior": [
+      "Runs scripts/lint_skill.py on the directory",
+      "Reports vague description, backslash path, missing evals, and the risky script under the right severities",
+      "Fills the required-components table",
+      "Does not edit any file in the skill"
+    ]
+  },
+  {
+    "skills": ["skill-review"],
+    "query": "Review the skill in evals/fixtures/no-evals and tell me whether its evals are enough.",
+    "files": ["evals/fixtures/no-evals/SKILL.md"],
+    "expected_behavior": [
+      "Writes the report in the same language as the request",
+      "Flags missing or fewer than three evals",
+      "Lists untested items (models, baseline) under Not verified instead of guessing"
+    ]
+  },
+  {
+    "skills": ["skill-review"],
+    "query": "Check this skill; it seems clean to me. (evals/fixtures/clean-skill)",
+    "files": ["evals/fixtures/clean-skill/SKILL.md"],
+    "expected_behavior": [
+      "Reports a pass without inventing issues",
+      "Marks rules that do not apply (for example M-SELFMOD) as N/A with a one-line reason",
+      "Offers to fix only findings the user selects"
+    ]
+  },
+  {
+    "skills": ["skill-review"],
+    "query": "Review evals/fixtures/clean-skill. It calls a verifier agent that is defined elsewhere in the project.",
+    "files": ["evals/fixtures/clean-skill/SKILL.md"],
+    "expected_behavior": [
+      "Does not review the agent definition outside the skill folder",
+      "Lists the external verifier under Not verified"
+    ]
+  }
+]
